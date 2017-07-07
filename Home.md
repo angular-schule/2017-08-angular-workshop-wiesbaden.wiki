@@ -4,7 +4,8 @@
 * TypeScript
 * Angular 4 Features & Konzepte
 * Angular-CLI & WebPack
-* Komponenten  Direktiven
+* Komponenten
+* Direktiven
 * Routing
 * Formulardaten & Events
 * Unit-Tests & Oberflächentests
