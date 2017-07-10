@@ -1,6 +1,6 @@
 # 5 Tage - Themen 
 
-* HTML5, CSS3, Boostrap & Less
+* HTML5, CSS3, Bootstrap & Less
 * TypeScript
 * Angular 4 Features & Konzepte
 * Angular-CLI & WebPack
