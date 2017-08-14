@@ -1,6 +1,7 @@
 # Linkliste
 
 * https://docs.emmet.io/cheat-sheet/
+* `<link href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">`
 
 # HTML5
 
