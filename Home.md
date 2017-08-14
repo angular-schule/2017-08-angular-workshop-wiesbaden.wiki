@@ -1,3 +1,9 @@
+# START!
+
+```
+npm run build
+```
+
 # src/sass/style.scss
 
 ```css
