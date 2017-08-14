@@ -2,7 +2,7 @@
 
 ```json
 {
-  "name": "html5-playground",
+  "name": "webpack-playground",
   "version": "1.0.0",
   "description": "a playground",
   "main": "index.js",
