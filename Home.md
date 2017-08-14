@@ -1,6 +1,6 @@
 # src/sass/style.scss
 
-```
+```css
 @import '~bootstrap/scss/bootstrap.scss';
 
 body {
@@ -10,7 +10,7 @@ body {
 
 # src/js/main.js
 
-```
+```js
 require("../sass/style.scss")
 
 console.log("hallo!")
@@ -18,7 +18,7 @@ console.log("hallo!")
 
 # webpack.config.js
 
-````json
+````js
 const path = require('path');
 const webpack = require('webpack');
 
