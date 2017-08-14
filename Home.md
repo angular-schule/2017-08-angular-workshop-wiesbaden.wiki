@@ -24,7 +24,7 @@ console.log("hallo!")
 
 # webpack.config.js
 
-````js
+```js
 const path = require('path');
 const webpack = require('webpack');
 
@@ -63,6 +63,12 @@ module.exports = {
   }
 };
 ```
+
+
+
+
+
+
 
 # package.json
 
