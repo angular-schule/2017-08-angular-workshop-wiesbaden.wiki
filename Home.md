@@ -123,15 +123,15 @@ module.exports = {
 
 # 5 Tage - Themen 
 
-* HTML5, CSS3, Bootstrap & Less
-* TypeScript
-* Angular 4 Features & Konzepte
-* Angular-CLI & WebPack
-* Komponenten
-* Direktiven
+* HTML5, CSS3, Bootstrap & Less ✔️
+* TypeScript ✔️
+* Angular 4 Features & Konzepte ✔️
+* Angular-CLI & WebPack ✔️
+* Komponenten ✔️
+* Direktiven ✔️
 * Routing
-* Formulardaten & Events
-* Unit-Tests & Oberflächentests
+* Formulardaten & Events ✔️
+* Unit-Tests & Oberflächentests ✔️
 * Kendo UI
 * Dependency Injection & Services
 * Formularverarbeitung
