@@ -1,4 +1,8 @@
 ```
+npm install --save @progress/kendo-theme-default
+```
+
+```
 // styles.scss
 @import "~@progress/kendo-theme-default/scss/all";
 ```
