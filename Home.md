@@ -8,7 +8,7 @@ npm install --save @progress/kendo-theme-default
 ```
 
 ```
-<kendo-grid [data]="books$ | async" [height]="410">
+<kendo-grid [data]="books" [height]="410">
 
     <kendo-grid-column field="isbn" title="ISBN" width="40"></kendo-grid-column>
     <kendo-grid-column field="title" title="Title" width="250"></kendo-grid-column>
