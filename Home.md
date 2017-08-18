@@ -1,3 +1,19 @@
+```
+// styles.scss
+@import "~@progress/kendo-theme-default/scss/all";
+```
+
+```
+<kendo-grid [data]="books$ | async" [height]="410">
+
+    <kendo-grid-column field="isbn" title="ISBN" width="40"></kendo-grid-column>
+    <kendo-grid-column field="title" title="Title" width="250"></kendo-grid-column>
+    <kendo-grid-column field="rating" title="Rating"></kendo-grid-column>
+    <kendo-grid-column field="description" title="Description"></kendo-grid-column>
+
+</kendo-grid>
+```
+
 # token-interceptor.service.ts
 
 ```typescript
